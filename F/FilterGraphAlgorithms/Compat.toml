@@ -12,6 +12,9 @@ SIMD = "3.8.0-3"
 ["0.13.5-0"]
 AdaptiveOpticsCalibration = "0.17.7-0.17"
 
+["0.13.6-0"]
+SparseArrays = "1"
+
 ["0.5.1"]
 AdaptiveOpticsCalibration = ["0.8", "0.12"]
 
