@@ -1,6 +1,5 @@
 [0]
 AppleAccelerate = "0.7"
-CUDA = "6.4.2-6"
 JSON3 = "1"
 Metal = "1"
 
@@ -10,6 +9,9 @@ AcceleratedKernels = "0.4"
 CSV = "0.10"
 Dagger = "0.19"
 Tables = "1"
+
+["0-0.3.33"]
+CUDA = "6.4.2-6"
 
 ["0.3-0"]
 AMDGPU = "2.9.2-2"
@@ -35,6 +37,9 @@ FilterGraphAlgorithms = "0.12.2-0.13"
 
 ["0.3.33-0"]
 FilterGraphs = "0.10.2-0.11"
+
+["0.3.34-0"]
+CUDA = "6.6.0-6"
 
 ["0.3.4-0.3.7"]
 Proper = "0.4"
