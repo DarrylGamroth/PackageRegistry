@@ -31,6 +31,9 @@ PipeWireAO_jll = "4.0.0-4.0.2"
 ["0.9.1"]
 PipeWireAO_jll = "4.0.1-4.0.2"
 
+["0.9.10-0"]
+PipeWireAO_jll = "4.0.13-4"
+
 ["0.9.2"]
 PipeWireAO_jll = "4.0.2"
 
@@ -40,5 +43,5 @@ julia = "1.13.0-1"
 ["0.9.3"]
 PipeWireAO_jll = "4.0.3-4"
 
-["0.9.6-0"]
+["0.9.6-0.9.9"]
 PipeWireAO_jll = "4.0.8-4"
