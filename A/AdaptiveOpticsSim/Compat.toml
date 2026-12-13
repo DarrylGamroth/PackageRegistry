@@ -9,19 +9,27 @@ Random = "1.9.0-1"
 SparseArrays = "1.9.0-1"
 SpecialFunctions = "2.8.0-2"
 Statistics = "1.9.0-1"
-julia = "1.12.0-1"
 
 ["0-0.2"]
 AdaptiveOpticsCalibration = "0.17"
 KernelAbstractions = "0.9.42-0.9"
 TOML = "1"
 
+["0-0.4.0"]
+julia = "1.12.0-1"
+
 ["0.3-0"]
-AdaptiveOpticsCalibration = "0.17.1-0.17"
 KernelAbstractions = "0.9.42-0.10"
+
+["0.3-0.4.0"]
+AdaptiveOpticsCalibration = "0.17.1-0.17"
 
 ["0.3.21-0"]
 Interpolations = "0.16"
 
 ["0.3.4-0"]
 SHA = ["0.7", "1"]
+
+["0.4.1-0"]
+AdaptiveOpticsCalibration = "0.18"
+julia = "1.13.0-1"
