@@ -1,0 +1,6 @@
+[0]
+AbstractFFTs = "1.5.0-1"
+CUDACore = "6.6"
+GPUCompiler = "2.29.0-2"
+LLVM = "10"
+julia = "1.10.0-1"

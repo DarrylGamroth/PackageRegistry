@@ -43,6 +43,7 @@ e41556b4-2a52-4a1a-932a-29b58442eb61 = { name = "SPECULAPipeWireHIL", path = "S/
 e50cd564-cd50-4a17-94cb-358ff85669a4 = { name = "SpidersSendEvent", path = "S/SpidersSendEvent" }
 ec67c574-ed8c-4e45-bdab-86d4779d2d90 = { name = "AgronaCounters", path = "A/AgronaCounters" }
 ee304b73-0f67-4038-8e67-62078cd066f9 = { name = "Aravis", path = "A/Aravis" }
+f3fb4d66-6309-4064-a096-5532b5a125f4 = { name = "MathDx", path = "M/MathDx" }
 f7939a7f-2bcc-4096-952b-c44031b5533b = { name = "Agent", path = "A/Agent" }
 f9ebe2b0-2178-47c6-b9d1-20f9bee126a8 = { name = "SnowflakeId", path = "S/SnowflakeId" }
 fde616d6-7f4b-4e2f-8ecf-0dc858f51131 = { name = "AndorSDK2CameraService", path = "A/AndorSDK2CameraService" }
