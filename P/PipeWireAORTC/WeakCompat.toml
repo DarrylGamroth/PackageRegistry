@@ -199,7 +199,7 @@ FilterGraphs = "0.10.3-0.10"
 ["0.7.20-0.7.45"]
 AdaptiveOpticsSim = "0.3.25-0.3"
 
-["0.7.24-0"]
+["0.7.24-0.9.0"]
 AMDGPU = "2.11.0-2"
 
 ["0.7.29-0.7.45"]
@@ -229,3 +229,6 @@ AdaptiveOpticsSimPipeWireHIL = "0.6"
 
 ["0.9-0"]
 AdaptiveOpticsSimPipeWireHIL = "0.6.1-0.6"
+
+["0.9.1-0"]
+AMDGPU = "2.13.1-2"
