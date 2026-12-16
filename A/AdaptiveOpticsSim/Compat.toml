@@ -24,7 +24,7 @@ KernelAbstractions = "0.9.42-0.10"
 ["0.3-0.4.0"]
 AdaptiveOpticsCalibration = "0.17.1-0.17"
 
-["0.3.21-0"]
+["0.3.21-0.4.4"]
 Interpolations = "0.16"
 
 ["0.3.4-0"]
@@ -41,3 +41,6 @@ AdaptiveOpticsCalibration = "0.18.1-0.18"
 
 ["0.4.4-0"]
 Adapt = "4"
+
+["0.4.5-0"]
+PrecompileTools = "1"
