@@ -2,3 +2,6 @@
 AMDGPU = "2"
 CUDA = "6"
 KernelAbstractions = "0.10"
+
+["0.12-0"]
+Agent = "0.4.1-0.4"

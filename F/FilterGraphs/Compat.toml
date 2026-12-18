@@ -33,5 +33,8 @@ FilterGraphAlgorithms = "0.13.11-0.13"
 ["0.11.8"]
 FilterGraphAlgorithms = "0.13.13-0.13"
 
-["0.11.9-0"]
+["0.11.9-0.11"]
 FilterGraphAlgorithms = "0.13.14-0.13"
+
+["0.12-0"]
+FilterGraphAlgorithms = "0.14"
