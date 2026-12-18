@@ -8,6 +8,11 @@ JuliaFilterGraph = "0.4"
 ["0.1.2-0.7.19"]
 CUDA = "6.4.2-6"
 
+["0.10-0"]
+FilterGraphAlgorithms = "0.13.13-0.14"
+FilterGraphPipeWire = "0.5.22-0.6"
+FilterGraphs = "0.11.8-0.12"
+
 ["0.2-0.2.10"]
 AdaptiveOpticsSim = "0.2.3-0.3"
 
@@ -217,12 +222,14 @@ FilterGraphs = "0.10.3-0.11"
 ["0.7.46-0"]
 AdaptiveOpticsCalibration = "0.18.1-0.18"
 AdaptiveOpticsSim = "0.4.2-0.4"
-FilterGraphAlgorithms = "0.13.13-0.13"
-FilterGraphPipeWire = "0.5.22-0.5"
-FilterGraphs = "0.11.8-0.11"
 
 ["0.7.46-0.7"]
 AdaptiveOpticsSimPipeWireHIL = "0.5.15-0.5"
+
+["0.7.46-0.9"]
+FilterGraphAlgorithms = "0.13.13-0.13"
+FilterGraphPipeWire = "0.5.22-0.5"
+FilterGraphs = "0.11.8-0.11"
 
 ["0.8"]
 AdaptiveOpticsSimPipeWireHIL = "0.6"
