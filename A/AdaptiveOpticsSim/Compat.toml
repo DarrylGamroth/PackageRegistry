@@ -45,5 +45,8 @@ Adapt = "4"
 ["0.4.5-0"]
 PrecompileTools = "1"
 
-["0.4.7-0"]
+["0.4.7"]
 AdaptiveOpticsCalibration = "0.18.3-0.18"
+
+["0.4.8-0"]
+AdaptiveOpticsCalibration = "0.18.4-0.18"
