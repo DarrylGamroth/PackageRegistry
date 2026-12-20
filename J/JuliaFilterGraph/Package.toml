@@ -2,3 +2,7 @@ name = "JuliaFilterGraph"
 uuid = "febeb008-6177-4a1b-bafd-f7a6a3435ad8"
 repo = "git@github.com:DarrylGamroth/JuliaFilterGraph.jl.git"
 subdir = "julia/JuliaFilterGraph"
+
+[metadata.deprecated]
+reason = "The private JuliaFilterGraph.jl repository is archived. New projects should use the packages from the public JuliaFilterGraph repository."
+alternative = "FilterGraphs and FilterGraphAlgorithms"
