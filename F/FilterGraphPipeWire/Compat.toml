@@ -161,4 +161,9 @@ FilterGraphs = "0.10.4-0.10"
 
 ["0.6-0"]
 FilterGraphAlgorithms = "0.14"
+
+["0.6.0"]
 FilterGraphs = "0.12"
+
+["0.6.1-0"]
+FilterGraphs = "0.12.1-0.12"
