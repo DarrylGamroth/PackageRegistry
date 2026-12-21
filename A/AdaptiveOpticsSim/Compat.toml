@@ -36,6 +36,9 @@ AdaptiveOpticsCalibration = "0.18"
 ["0.4.1-0"]
 julia = "1.13.0-1"
 
+["0.4.10-0"]
+AdaptiveOpticsCalibration = "0.18.6-0.18"
+
 ["0.4.2-0.4.6"]
 AdaptiveOpticsCalibration = "0.18.1-0.18"
 
@@ -53,6 +56,3 @@ AdaptiveOpticsCalibration = "0.18.4-0.18"
 
 ["0.4.9"]
 AdaptiveOpticsCalibration = "0.18.5-0.18"
-
-["0.4.10-0"]
-AdaptiveOpticsCalibration = "0.18.6-0.18"
