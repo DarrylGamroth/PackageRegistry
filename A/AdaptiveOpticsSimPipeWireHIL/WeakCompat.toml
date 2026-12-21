@@ -22,5 +22,8 @@ CUDA = "6.5.1-6"
 ["0.6.0"]
 PipeWireAORTC = "0.8"
 
-["0.6.1-0"]
+["0.6.1"]
 PipeWireAORTC = "0.9"
+
+["0.6.2-0"]
+PipeWireAORTC = "0.9-0.10"
