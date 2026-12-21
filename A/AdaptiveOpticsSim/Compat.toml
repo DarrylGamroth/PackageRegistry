@@ -51,5 +51,8 @@ AdaptiveOpticsCalibration = "0.18.3-0.18"
 ["0.4.8"]
 AdaptiveOpticsCalibration = "0.18.4-0.18"
 
-["0.4.9-0"]
+["0.4.9"]
 AdaptiveOpticsCalibration = "0.18.5-0.18"
+
+["0.4.10-0"]
+AdaptiveOpticsCalibration = "0.18.6-0.18"
