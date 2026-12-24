@@ -26,3 +26,6 @@ Proper = "0686a737-3bdd-44da-9bf7-6692cf630078"
 
 ["0.4.14-0"]
 MathDx = "f3fb4d66-6309-4064-a096-5532b5a125f4"
+
+["0.5-0"]
+ChainRulesCore = "d360d2e6-b24c-11e9-a2a3-2a2ae2dbcce4"

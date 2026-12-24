@@ -51,9 +51,11 @@ Agent = "0.4.1-0.4"
 julia = "1.13.0-1"
 
 ["0.5.15-0"]
-AdaptiveOpticsSim = "0.4.2-0.4"
 PipeWireAO = "0.9.10-0.9"
 PipeWireAO_jll = "4.0.13-4"
+
+["0.5.15-0.6.3"]
+AdaptiveOpticsSim = "0.4.2-0.4"
 
 ["0.5.2-0.5.4"]
 AdaptiveOpticsSim = "0.3.23-0.3"
@@ -70,3 +72,6 @@ PipeWireAO_jll = "4.0.0-4.0.2"
 ["0.5.8-0.5.14"]
 PipeWireAO = "0.9.3-0.9"
 PipeWireAO_jll = "4.0.3-4"
+
+["0.6.4-0"]
+AdaptiveOpticsSim = "0.4.2-0.5"
