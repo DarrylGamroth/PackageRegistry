@@ -73,5 +73,8 @@ PipeWireAO_jll = "4.0.0-4.0.2"
 PipeWireAO = "0.9.3-0.9"
 PipeWireAO_jll = "4.0.3-4"
 
-["0.6.4-0"]
+["0.6.4"]
 AdaptiveOpticsSim = "0.4.2-0.5"
+
+["0.6.5-0"]
+AdaptiveOpticsSim = "0.4.2-0.6"

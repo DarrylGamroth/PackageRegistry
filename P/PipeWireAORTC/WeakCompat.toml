@@ -13,8 +13,11 @@ FilterGraphAlgorithms = "0.13.13-0.14"
 FilterGraphPipeWire = "0.5.22-0.6"
 FilterGraphs = "0.11.8-0.12"
 
-["0.10.2-0"]
+["0.10.2"]
 AdaptiveOpticsSim = "0.4.2-0.5"
+
+["0.10.3-0"]
+AdaptiveOpticsSim = "0.4.2-0.6"
 
 ["0.2-0.2.10"]
 AdaptiveOpticsSim = "0.2.3-0.3"
