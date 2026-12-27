@@ -139,7 +139,7 @@ FilterGraphs = "0.11.6-0.11"
 FilterGraphAlgorithms = "0.13.13-0.13"
 FilterGraphs = "0.11.8-0.11"
 
-["0.5.22-0"]
+["0.5.22-0.6.1"]
 PipeWireAO = "0.9.10-0.9"
 
 ["0.5.23-0.5"]
@@ -159,11 +159,16 @@ FilterGraphAlgorithms = "0.12.4-0.12"
 ["0.5.7-0.5.11"]
 FilterGraphs = "0.10.4-0.10"
 
-["0.6-0"]
+["0.6-0.6.1"]
 FilterGraphAlgorithms = "0.14"
 
 ["0.6.0"]
 FilterGraphs = "0.12"
 
-["0.6.1-0"]
+["0.6.1"]
 FilterGraphs = "0.12.1-0.12"
+
+["0.6.2-0"]
+FilterGraphAlgorithms = "0.14.2-0.14"
+FilterGraphs = "0.12.2-0.12"
+PipeWireAO = "0.10"
