@@ -114,3 +114,6 @@ git-tree-sha1 = "10b7538fc523e549fa12225948c721d02b26616a"
 
 ["5.0.1+0"]
 git-tree-sha1 = "7c90a549ccdcbcfdefaa5495cb052dee0d53f4c7"
+
+["5.0.2+0"]
+git-tree-sha1 = "e06689353b13ed8dd13deb4e0b8521b862271a9e"
