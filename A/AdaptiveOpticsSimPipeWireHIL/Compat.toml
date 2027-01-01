@@ -82,6 +82,12 @@ AdaptiveOpticsSim = "0.4.2-0.6"
 ["0.6.6-0"]
 AdaptiveOpticsSim = "0.4.2-0.7"
 
-["0.6.7-0"]
+["0.6.7"]
 PipeWireAO = "0.10"
+
+["0.6.7-0"]
 PipeWireAO_jll = "5"
+
+["0.6.8-0"]
+HdrHistogram = "0.4"
+PipeWireAO = "0.10.2-0.10"

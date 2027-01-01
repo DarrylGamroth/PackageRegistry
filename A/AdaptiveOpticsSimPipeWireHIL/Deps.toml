@@ -14,3 +14,6 @@ Agent = "f7939a7f-2bcc-4096-952b-c44031b5533b"
 
 ["0.5.6-0"]
 PipeWireAO_jll = "cde84cf6-9a21-5ce0-b5e3-1526e778c30b"
+
+["0.6.8-0"]
+HdrHistogram = "d0b8ac25-3072-4075-acf5-4a93ba78f71f"
