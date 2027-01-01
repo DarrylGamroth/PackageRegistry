@@ -7,6 +7,9 @@ PipeWireAO_jll = "1.7.0-1"
 ["0.10-0"]
 PipeWireAO_jll = "5"
 
+["0.10.2-0"]
+Libdl = "1"
+
 ["0.2-0"]
 UnsafeArrays = "1"
 
