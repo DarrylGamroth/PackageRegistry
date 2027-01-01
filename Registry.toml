@@ -22,6 +22,7 @@ description = "Darryl Gamroth's Julia Package Repository"
 5c25fbc6-c823-4e8d-82ee-a726f35d2972 = { name = "StaticKV", path = "S/StaticKV" }
 5d815c25-fdf3-4508-8205-db8be38ea5d0 = { name = "PipeWireAO", path = "P/PipeWireAO" }
 6b5ade5d-6e95-4584-b343-73eec2e8782b = { name = "Clocks", path = "C/Clocks" }
+701a9806-864a-4ba1-9992-6e690b7d987a = { name = "VortexCUDA_jll", path = "jll/V/VortexCUDA_jll" }
 8053475d-7091-4a8a-adbc-8ed688b6da8d = { name = "FilterGraphs", path = "F/FilterGraphs" }
 85e1e58a-8f06-47dc-8621-d49759448faa = { name = "AndorSDK2", path = "A/AndorSDK2" }
 85f7f4a7-a12e-4ee9-8bd3-029d81bb7692 = { name = "Vortex_jll", path = "jll/V/Vortex_jll" }
